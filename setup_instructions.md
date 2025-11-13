@@ -62,25 +62,7 @@ curl -X POST http://localhost:5000/predict \
   }'
 ```
 
-## Generating PDF from Markdown
 
-To convert the markdown assignment document to PDF, you can use:
-
-### Option 1: Using Pandoc (Recommended)
-```bash
-# Install pandoc: https://pandoc.org/installing.html
-pandoc AI_Development_Workflow_Assignment.md -o AI_Development_Workflow_Assignment.pdf --pdf-engine=xelatex
-```
-
-### Option 2: Using Online Tools
-- Use online markdown to PDF converters
-- Or use VS Code with Markdown PDF extension
-
-### Option 3: Using Python (markdown2pdf)
-```bash
-pip install markdown2pdf
-# Then use a markdown to PDF converter library
-```
 
 ## Project Structure
 

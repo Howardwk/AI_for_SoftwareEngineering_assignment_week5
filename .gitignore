@@ -55,9 +55,7 @@ datasets/
 
 # Output files
 outputs/
-*.png
-*.jpg
-*.pdf
+
 *.log
 
 # Environment variables
