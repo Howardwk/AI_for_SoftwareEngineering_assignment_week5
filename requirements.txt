@@ -1,0 +1,30 @@
+# Requirements for AI Development Workflow Assignment
+# Patient Readmission Risk Prediction System
+
+# Core Data Science Libraries
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Model Persistence
+joblib>=1.3.0
+
+# API Development (for deployment)
+flask>=2.3.0
+flask-cors>=4.0.0
+
+# Optional: For advanced feature engineering
+# nltk>=3.8.0  # For NLP if processing clinical notes
+# transformers>=4.30.0  # For clinicalBERT if using transformer models
+
+# Development Tools (optional)
+# jupyter>=1.0.0
+# ipython>=8.12.0
+# pytest>=7.4.0  # For testing
+
